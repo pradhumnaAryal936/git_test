@@ -1,0 +1,5 @@
+Hello world !
+I am currently learning Web development with the odin Project and plan to complete
+the foundation course along with all the projects in 100 Days .
+You can also look at my journey in X where I post daily on ehat i learned that day 
+as part of my #100DaysOfCode challenge .
